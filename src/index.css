@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #16284C;
+  --color-navy-deep: #0F1D38;
+  --color-navy-surface: #1E345F;
+  --color-amber: #FFB547;
+  --color-amber-hover: #F5A32E;
+  --color-cream: #FAF7F0;
+  --color-cream-soft: #F2EDE2;
+  --color-cream-border: #E2D9C8;
+  --color-charcoal: #2C2830;
+  --color-charcoal-muted: #5C5662;
+
+  --font-serif: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    color: var(--color-charcoal);
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+
+  button, a {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-amber);
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.journal-grid-dark {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.journal-grid-light {
+  background-image:
+    linear-gradient(to right, rgba(22, 40, 76, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(22, 40, 76, 0.045) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
