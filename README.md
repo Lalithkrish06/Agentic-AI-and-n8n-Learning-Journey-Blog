@@ -42,7 +42,9 @@
 
 Learn **Agentic AI** by building, not just reading. Each day added one new capability, and each build became its own repository with architecture diagrams, setup steps, and honest limitations.
 
-> 💡 The full story, with chapters, explanations, and reflections, lives on the **[live journal](https://agentic-ai-n8n-journey.lalithkrish.dev/)**.
+> 💡 The full story, with chapters, explanations, and reflections, lives on the <a href="https://agentic-ai-n8n-journey.lalithkrish.dev/">
+  <img src="https://img.shields.io/badge/▶%20OPEN%20THE%20LIVE%20JOURNAL-16284C?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open the Live Journal">
+</a>
 
 ---
 
